@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  我是 <a href="https://github.com/buynao">Law</a>，来自武汉的开发者。关注前端、AI 与区块链，热爱构建交互式学习工具与有趣的产品。
+  我是 <a href="https://github.com/buynao">Law</a>，来自武汉的开发者。关注前端、AI 与区块链。
 </p>
 
 <p align="center">
