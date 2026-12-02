@@ -25,5 +25,5 @@
 </p>
 
 <p align="center">
-  I'm <a href="https://github.com/buynao">Law</a>, a developer based in Wuhan. Passionate about Frontend, AI, and Blockchain — building interactive learning tools and sharing along the way.
+  I'm <a href="https://github.com/buynao">Law</a>, a developer based in Wuhan. Passionate about Frontend, AI, and Blockchain.
 </p>
